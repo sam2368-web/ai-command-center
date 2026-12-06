@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2>⚡ AI COMMAND</h2>
+      <p class="muted">YOUR AI WORKSPACE</p>
+      <div class="nav active">◈ Dashboard</div>
+      <div class="nav">◉ AI Team</div>
+      <div class="nav">▤ Compare Answers</div>
+      <div class="nav">⚙ Settings</div>
+      <div class="bottom">VERSION 1.0 · FREE</div>
+    </aside>
+
+    <main class="main">
+      <header>
+        <div>
+          <p class="muted">PERSONAL AI WORKSPACE</p>
+          <h1>Command Center</h1>
+        </div>
+        <span class="status">● SYSTEM READY</span>
+      </header>
+
+      <section class="welcome">
+        <p class="muted">WELCOME TO YOUR AI TEAM</p>
+        <h2>One question. Multiple perspectives.</h2>
+        <p>Send a task to your AI team and compare their answers.</p>
+      </section>
+
+      <section class="team">
+        <div class="section-heading">
+          <h2>Your AI Team</h2>
+          <span class="muted">MANUAL MODE</span>
+        </div>
+
+        <div class="cards">
+          <div class="ai-card">
+            <span class="ai-icon">✦</span>
+            <h3>ChatGPT</h3>
+            <p>General intelligence</p>
+            <span class="tag">Prompt ready</span>
+          </div>
+          <div class="ai-card">
+            <span class="ai-icon">✧</span>
+            <h3>Gemini</h3>
+            <p>Research & ideas</p>
+            <span class="tag">Prompt ready</span>
+          </div>
+          <div class="ai-card">
+            <span class="ai-icon">◈</span>
+            <h3>Claude</h3>
+            <p>Analysis & writing</p>
+            <span class="tag">Prompt ready</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <h2>Ask Your AI Team</h2>
+        <textarea id="question" placeholder="Type your question or task here..."></textarea>
+        <button id="sendBtn">Generate Team Prompts →</button>
+        <p id="message" class="muted"></p>
+        <div id="results"></div>
+      </section>
+<section class="workspace">
+  <h2>Recent Chat History</h2>
+  <div id="history">
+    <p class="muted">No saved chats yet.</p>
+  </div>
+  <button id="clearHistory">Clear History</button>
+</section>
+      <footer>AI COMMAND CENTER · BUILT FOR YOUR IDEAS</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
